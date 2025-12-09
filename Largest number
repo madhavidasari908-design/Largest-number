@@ -1,0 +1,12 @@
+#include<stdio.h>
+int main()
+{
+    int x=45,y=54,z=59;
+    if(x > y && x > z)
+    printf("%d", x);
+    else if(y > x && y> z)
+    printf("%d", y);
+    else
+    printf("%d", z);
+    return 0;
+}
